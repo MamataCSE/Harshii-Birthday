@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Harshii's Universe ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="sparkles" aria-hidden="true"></div>
+  <main class="shell">
+    <section id="welcome" class="screen active">
+      <div class="planet">✦</div>
+      <p class="eyebrow">A LITTLE UNIVERSE MADE JUST FOR YOU</p>
+      <h1>Welcome to<br><span>Harshii's Universe</span></h1>
+      <p class="lead">A tiny adventure filled with memories, laughter, surprises and lots of birthday magic.</p>
+      <button id="startButton" class="primary">Start the adventure <span>→</span></button>
+      <p class="tiny">✨ Made with lots of love and friendship ✨</p>
+    </section>
+
+    <section id="intro" class="screen">
+      <p class="eyebrow">YOUR MISSION</p>
+      <h2>10 little mysteries.<br><span>One big surprise.</span></h2>
+      <p class="lead">Solve each question to collect stars. Every answer takes you one step closer to your surprise!</p>
+      <div class="mini-stats"><span>⭐ 10 stars to collect</span><span>🎁 1 special surprise</span></div>
+      <button id="introNext" class="primary">Let's go <span>→</span></button>
+    </section>
+
+    <section id="map" class="screen">
+      <p class="eyebrow">THE TREASURE MAP</p>
+      <h2>Your adventure map</h2>
+      <p class="lead">Complete the levels one by one and collect your stars.</p>
+      <div class="progress-track"><div id="mapProgress"></div></div>
+      <p id="mapProgressText" class="tiny">0 of 10 mysteries solved</p>
+      <div id="mapGrid" class="map-grid"></div>
+      <p class="star-total">⭐ Stars collected: <b id="starsCount">0</b></p>
+    </section>
+
+    <section id="quiz" class="screen">
+      <div class="quiz-top"><button id="quizBack" class="text-button">← Map</button><span id="quizStars">⭐ 0</span></div>
+      <p class="eyebrow" id="quizLevel">MYSTERY 1 OF 10</p>
+      <div class="question-card">
+        <div id="questionEmoji" class="question-emoji">🔎</div>
+        <p id="questionCategory" class="eyebrow">THE MYSTERY</p>
+        <h2 id="questionTitle">A little mystery</h2>
+        <p id="questionText" class="lead"></p>
+        <input id="answerInput" type="text" placeholder="Type your answer..." autocomplete="off">
+        <button id="submitAnswer" class="primary full">Check my answer</button>
+        <button id="hintButton" class="text-button">Need a hint?</button>
+        <p id="hintText" class="hint hidden"></p>
+        <p id="answerFeedback" class="feedback" aria-live="polite"></p>
+        <div id="answerReward" class="reward hidden">
+          <h3>⭐ Mystery solved!</h3>
+          <p id="rewardMessage"></p>
+          <button id="nextQuestion" class="primary full">Continue →</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="letter" class="screen">
+      <p class="eyebrow">A NOTE FOR YOU</p>
+      <h2>A little letter 💌</h2>
+      <div class="letter-paper">
+        <p>Dear Harshii,</p>
+        <p>Some people make ordinary days brighter just by being themselves. You are one of those people. May your days be full of laughter, lovely memories, new adventures and people who always cheer you on.</p>
+        <p>Keep being your wonderful, funny and unique self. You deserve a year filled with happiness and beautiful surprises.</p>
+        <p class="signature">With lots of wishes,<br>Your friend ✨</p>
+      </div>
+      <button id="letterNext" class="primary">One more surprise →</button>
+    </section>
+
+    <section id="countdown" class="screen">
+      <p class="eyebrow">THE BIG DAY</p>
+      <h2>Birthday magic is here! 🎂</h2>
+      <p class="lead">A new year of memories, smiles and exciting beginnings is waiting for you.</p>
+      <div class="countdown-grid">
+        <div><b id="days">00</b><span>Days</span></div>
+        <div><b id="hours">00</b><span>Hours</span></div>
+        <div><b id="minutes">00</b><span>Minutes</span></div>
+        <div><b id="seconds">00</b><span>Seconds</span></div>
+      </div>
+      <p class="tiny">Change the birthday date in script.js to set the countdown.</p>
+      <button id="countdownNext" class="primary">Open your gift 🎁</button>
+    </section>
+
+    <section id="gift" class="screen">
+      <p class="eyebrow">A FINAL LITTLE SURPRISE</p>
+      <h2>Your gift is waiting!</h2>
+      <button id="giftButton" class="gift-box" aria-label="Open gift">🎁</button>
+      <p id="giftMessage" class="lead">Tap the gift to reveal your birthday wish.</p>
+      <button id="giftNext" class="primary hidden">Celebrate! ✨</button>
+    </section>
+
+    <section id="final" class="screen">
+      <div class="final-crown">👑</div>
+      <p class="eyebrow">MISSION COMPLETED</p>
+      <h1>Happy Birthday,<br><span>Harshii!</span></h1>
+      <p class="lead">May your smile stay bright, your dreams grow bigger and your year be filled with unforgettable moments.</p>
+      <div class="final-message">You are one of a kind. Keep shining! 💖</div>
+      <button id="celebrateButton" class="primary">Celebrate again 🎉</button>
+      <p class="tiny">Made especially for Harshii ✨</p>
+    </section>
+  </main>
+  <div id="confetti" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
